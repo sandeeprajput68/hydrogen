@@ -1,0 +1,59 @@
+/* ROOT MENU */
+.menu-root {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+/* MEGA MENU CONTAINER */
+.mega-menu {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  width: 100%;
+  background: white;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  z-index: 999;
+}
+
+/* GRID */
+.mega-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+}
+
+/* COLUMN */
+.mega-column h4 {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.mega-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.mega-column li {
+  margin-bottom: 6px;
+}
+
+/* PROMO */
+.mega-promo img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.mega-promo p {
+  margin-top: 10px;
+  font-weight: bold;
+}
+.product-card {
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

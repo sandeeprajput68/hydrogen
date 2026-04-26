@@ -13,7 +13,7 @@
   },
   "prettier": "@shopify/prettier-config",
   "dependencies": {
-    "@shopify/hydrogen": "^2026.1.4",
+    "@shopify/hydrogen": "^2026.4.0",
     "@shopify/hydrogen-react": "^2026.1.2",
     "graphql": "^16.10.0",
     "graphql-tag": "^2.12.6",
@@ -32,7 +32,7 @@
     "@graphql-codegen/cli": "^6.2.1",
     "@react-router/dev": "7.12.0",
     "@react-router/fs-routes": "7.12.0",
-    "@shopify/cli": "3.91.1",
+    "@shopify/cli": "^3.93.2",
     "@shopify/hydrogen-codegen": "^0.2.1",
     "@shopify/mini-oxygen": "^4.0.2",
     "@shopify/oxygen-workers-types": "^4.1.6",
